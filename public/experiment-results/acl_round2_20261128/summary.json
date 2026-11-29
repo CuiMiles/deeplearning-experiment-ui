@@ -1,7 +1,7 @@
 {
   "final_reports_ready": {
     "acl_round2_20261128": true,
-    "acl_round2_controls_20261128": false
+    "acl_round2_controls_20261128": true
   },
   "runs": {
     "soccer_gmr": {
@@ -123,9 +123,10 @@
         "dev24",
         "omtg",
         "holdout_multi",
-        "charades"
+        "charades",
+        "activitynet"
       ],
-      "evaluation_complete": false
+      "evaluation_complete": true
     },
     "scalar_discount": {
       "training_complete": true,
@@ -350,6 +351,12 @@
         "n": 500,
         "tF1@0.5": 61.4,
         "EtF1": 57.73,
+        "later_hit_pct": null
+      },
+      "activitynet": {
+        "n": 500,
+        "tF1@0.5": 65.02,
+        "EtF1": 59.2,
         "later_hit_pct": null
       }
     },

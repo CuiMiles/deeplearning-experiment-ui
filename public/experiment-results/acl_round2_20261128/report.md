@@ -3,7 +3,7 @@
 [实验设置](README.md) · [机器可读汇总](summary.json)
 
 主实验最终统计：已生成。
-B2 和整句折扣的最终配对统计：待生成。
+B2 和整句折扣的最终配对统计：已生成。
 
 | 对照组 | 100 步训练 | 已核对完整评测集 | 整组评测 |
 |---|---|---|---|
@@ -14,7 +14,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_protect_30` | 完成 | 3/3 | 完成 |
 | `span_50` | 完成 | 3/3 | 完成 |
 | `span_protect_50` | 完成 | 3/3 | 完成 |
-| `omtg_temporal` | 完成 | 5/6 | 待完成 |
+| `omtg_temporal` | 完成 | 6/6 | 完成 |
 | `scalar_discount` | 完成 | 6/6 | 完成 |
 | `scalar_discount_30` | 完成 | 3/3 | 完成 |
 
@@ -55,6 +55,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `omtg_temporal` | omtg | 320 | 56.10 | 25.97 | 55.29 |
 | `omtg_temporal` | holdout_multi | 301 | 69.67 | 44.06 | 61.40 |
 | `omtg_temporal` | charades | 500 | 61.40 | 57.73 | — |
+| `omtg_temporal` | activitynet | 500 | 65.02 | 59.20 | — |
 | `scalar_discount` | internal_dev | 72 | 68.23 | 57.87 | 63.44 |
 | `scalar_discount` | dev24 | 48 | 67.71 | 18.40 | 44.79 |
 | `scalar_discount` | omtg | 320 | 57.91 | 25.75 | 56.21 |
@@ -73,3 +74,4 @@ B2 和整句折扣的最终配对统计：待生成。
 - [B1 奖励移植对照](b1_comparison.csv)
 - [误报、误拒答与单段评测](guardrails.csv)
 - [训练采样中隐藏末段的命中统计](hidden_training_events.csv)
+- [B2 与整句折扣配对分析](paired_comparisons.csv)
