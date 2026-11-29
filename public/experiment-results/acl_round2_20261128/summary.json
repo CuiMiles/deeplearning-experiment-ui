@@ -14,7 +14,9 @@
         "charades",
         "activitynet"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     },
     "span_25": {
@@ -24,7 +26,9 @@
         "dev24",
         "omtg"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     },
     "span_protect_25": {
@@ -121,8 +125,22 @@
     }
   },
   "scores": {
-    "soccer_gmr": {},
-    "span_25": {},
+    "soccer_gmr": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 70.1,
+        "EtF1": 59.05,
+        "later_hit_pct": 66.22
+      }
+    },
+    "span_25": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 69.53,
+        "EtF1": 55.11,
+        "later_hit_pct": 63.99
+      }
+    },
     "span_protect_25": {},
     "span_30": {},
     "span_protect_30": {
