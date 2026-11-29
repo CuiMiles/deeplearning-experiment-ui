@@ -59,9 +59,10 @@
       ],
       "verified_suites": [
         "internal_dev",
-        "dev24"
+        "dev24",
+        "omtg"
       ],
-      "evaluation_complete": false
+      "evaluation_complete": true
     },
     "span_protect_30": {
       "training_complete": true,
@@ -228,6 +229,12 @@
         "tF1@0.5": 67.43,
         "EtF1": 18.06,
         "later_hit_pct": 42.71
+      },
+      "omtg": {
+        "n": 320,
+        "tF1@0.5": 56.97,
+        "EtF1": 25.1,
+        "later_hit_pct": 52.68
       }
     },
     "span_protect_30": {
