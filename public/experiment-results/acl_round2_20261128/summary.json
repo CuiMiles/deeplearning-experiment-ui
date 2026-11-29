@@ -110,7 +110,8 @@
         "activitynet"
       ],
       "verified_suites": [
-        "internal_dev"
+        "internal_dev",
+        "dev24"
       ],
       "evaluation_complete": false
     },
@@ -260,6 +261,12 @@
         "tF1@0.5": 68.04,
         "EtF1": 57.15,
         "later_hit_pct": 61.28
+      },
+      "dev24": {
+        "n": 48,
+        "tF1@0.5": 70.0,
+        "EtF1": 28.24,
+        "later_hit_pct": 56.25
       }
     },
     "scalar_discount": {
