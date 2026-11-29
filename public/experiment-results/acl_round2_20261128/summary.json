@@ -68,7 +68,7 @@
       "evaluation_complete": true
     },
     "span_50": {
-      "training_complete": false,
+      "training_complete": true,
       "expected_suites": [
         "internal_dev",
         "dev24",
