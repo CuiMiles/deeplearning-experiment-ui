@@ -120,7 +120,8 @@
       "verified_suites": [
         "internal_dev",
         "dev24",
-        "omtg"
+        "omtg",
+        "holdout_multi"
       ],
       "evaluation_complete": false
     },
@@ -329,6 +330,12 @@
         "tF1@0.5": 56.1,
         "EtF1": 25.97,
         "later_hit_pct": 55.29
+      },
+      "holdout_multi": {
+        "n": 301,
+        "tF1@0.5": 69.67,
+        "EtF1": 44.06,
+        "later_hit_pct": 61.4
       }
     },
     "scalar_discount": {
