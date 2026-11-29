@@ -109,7 +109,9 @@
         "charades",
         "activitynet"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     },
     "scalar_discount": {
@@ -252,7 +254,14 @@
         "later_hit_pct": 53.42
       }
     },
-    "omtg_temporal": {},
+    "omtg_temporal": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 68.04,
+        "EtF1": 57.15,
+        "later_hit_pct": 61.28
+      }
+    },
     "scalar_discount": {
       "internal_dev": {
         "n": 72,

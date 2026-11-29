@@ -14,7 +14,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_protect_30` | 完成 | 3/3 | 完成 |
 | `span_50` | 完成 | 0/3 | 待完成 |
 | `span_protect_50` | 完成 | 3/3 | 完成 |
-| `omtg_temporal` | 完成 | 0/6 | 待完成 |
+| `omtg_temporal` | 完成 | 1/6 | 待完成 |
 | `scalar_discount` | 完成 | 2/6 | 待完成 |
 | `scalar_discount_30` | 完成 | 2/3 | 待完成 |
 
@@ -42,6 +42,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_protect_50` | internal_dev | 72 | 69.25 | 54.71 | 63.37 |
 | `span_protect_50` | dev24 | 48 | 68.12 | 19.79 | 42.71 |
 | `span_protect_50` | omtg | 320 | 57.47 | 25.41 | 53.42 |
+| `omtg_temporal` | internal_dev | 72 | 68.04 | 57.15 | 61.28 |
 | `scalar_discount` | internal_dev | 72 | 68.23 | 57.87 | 63.44 |
 | `scalar_discount` | dev24 | 48 | 67.71 | 18.40 | 44.79 |
 | `scalar_discount_30` | internal_dev | 72 | 67.16 | 53.36 | 61.01 |
