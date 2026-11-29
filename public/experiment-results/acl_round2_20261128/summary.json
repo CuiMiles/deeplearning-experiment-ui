@@ -41,7 +41,8 @@
         "omtg"
       ],
       "verified_suites": [
-        "internal_dev"
+        "internal_dev",
+        "dev24"
       ],
       "evaluation_complete": false
     },
@@ -53,7 +54,8 @@
         "omtg"
       ],
       "verified_suites": [
-        "internal_dev"
+        "internal_dev",
+        "dev24"
       ],
       "evaluation_complete": false
     },
@@ -173,6 +175,12 @@
         "tF1@0.5": 70.52,
         "EtF1": 58.97,
         "later_hit_pct": 66.91
+      },
+      "dev24": {
+        "n": 48,
+        "tF1@0.5": 69.65,
+        "EtF1": 25.69,
+        "later_hit_pct": 48.96
       }
     },
     "span_30": {
@@ -181,6 +189,12 @@
         "tF1@0.5": 68.21,
         "EtF1": 52.47,
         "later_hit_pct": 61.74
+      },
+      "dev24": {
+        "n": 48,
+        "tF1@0.5": 67.43,
+        "EtF1": 18.06,
+        "later_hit_pct": 42.71
       }
     },
     "span_protect_30": {
