@@ -1,0 +1,5 @@
+{
+  "native_empty": "You are given a video.\nTask: temporal retrieval.\nGiven the query: \"{query}\", return ALL time spans (in seconds) where the query is relevant.\nOutput format MUST be a JSON array of [start, end] pairs, e.g. [[0, 3.5], [10, 12]].\n\nIf the requested event does not occur, return [].",
+  "unified_json": "Find every time interval in the video that matches this query: \"{query}\".\nUse seconds from this video. If there is no match, return []. For one match, give one interval. For repeated matches, give one interval per separate occurrence, in chronological order.\nReturn only a JSON array of [start, end] pairs. Format examples: [], [[2, 5]], [[2, 5], [9, 12]].",
+  "unified_text": "Find every time interval in the video that matches this query: \"{query}\".\nUse seconds from this video. If there is no match, return []. For one match, give one interval. For repeated matches, give one interval per separate occurrence, in chronological order.\nReturn only Start/End pairs separated by a semicolon. Format examples: [], Start: 2s, End: 5s, or Start: 2s, End: 5s; Start: 9s, End: 12s."
+}

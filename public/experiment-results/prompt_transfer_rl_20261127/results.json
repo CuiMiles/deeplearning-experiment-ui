@@ -1,0 +1,499 @@
+{
+  "sft": {
+    "native_empty": {
+      "score": 0.6111111111111112,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.625,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 11
+        }
+      }
+    },
+    "unified_json": {
+      "score": 0.5833333333333333,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.125,
+          "exact": 1,
+          "empty": 1,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.6666666666666666,
+          "exact": 2,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 10
+        }
+      }
+    },
+    "unified_text": {
+      "score": 0.5833333333333334,
+      "format_correct": 18,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.5416666666666666,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 8,
+          "truth": 16,
+          "returned": 14
+        }
+      }
+    }
+  },
+  "native_empty": {
+    "native_empty": {
+      "score": 0.6111111111111112,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.625,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 11
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_json": {
+      "score": 0.5833333333333333,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.125,
+          "exact": 1,
+          "empty": 1,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.6666666666666666,
+          "exact": 2,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 10
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_text": {
+      "score": 0.5833333333333334,
+      "format_correct": 18,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.5416666666666666,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 8,
+          "truth": 16,
+          "returned": 14
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "unified_json": {
+    "native_empty": {
+      "score": 0.6111111111111112,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.625,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 11
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_json": {
+      "score": 0.5833333333333333,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.125,
+          "exact": 1,
+          "empty": 1,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.6666666666666666,
+          "exact": 2,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 10
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_text": {
+      "score": 0.5833333333333334,
+      "format_correct": 17,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.5416666666666666,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 8,
+          "truth": 16,
+          "returned": 14
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "unified_text": {
+    "native_empty": {
+      "score": 0.6111111111111112,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 6
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.625,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 11
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_json": {
+      "score": 0.5833333333333333,
+      "format_correct": 24,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.125,
+          "exact": 1,
+          "empty": 1,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.6666666666666666,
+          "exact": 2,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 9,
+          "truth": 16,
+          "returned": 10
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    },
+    "unified_text": {
+      "score": 0.5833333333333334,
+      "format_correct": 17,
+      "semantically_parseable": 24,
+      "buckets": {
+        "zero": {
+          "f1": 0.25,
+          "exact": 2,
+          "empty": 2,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 0,
+          "truth": 0,
+          "returned": 7
+        },
+        "one": {
+          "f1": 0.9583333333333334,
+          "exact": 7,
+          "empty": 0,
+          "later_hits": 0,
+          "later_truth": 0,
+          "hits": 8,
+          "truth": 8,
+          "returned": 9
+        },
+        "multi": {
+          "f1": 0.5416666666666666,
+          "exact": 3,
+          "empty": 0,
+          "later_hits": 3,
+          "later_truth": 8,
+          "hits": 8,
+          "truth": 16,
+          "returned": 14
+        }
+      },
+      "delta": 0.0,
+      "delta_ci95_video": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

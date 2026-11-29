@@ -1,0 +1,110 @@
+{
+  "native_empty": {
+    "valid": 24,
+    "by": {
+      "zero": {
+        "n": 8,
+        "exact": 2,
+        "hits": 0,
+        "targets": 0,
+        "pred": 7,
+        "empty": 2,
+        "f1": 0.25,
+        "at_least_two_hits": 0
+      },
+      "one": {
+        "n": 8,
+        "exact": 7,
+        "hits": 8,
+        "targets": 8,
+        "pred": 9,
+        "empty": 0,
+        "f1": 0.9583,
+        "at_least_two_hits": 0
+      },
+      "multi": {
+        "n": 8,
+        "exact": 3,
+        "hits": 9,
+        "targets": 16,
+        "pred": 11,
+        "empty": 0,
+        "f1": 0.625,
+        "at_least_two_hits": 3
+      }
+    },
+    "macro": 0.6111
+  },
+  "unified_json": {
+    "valid": 24,
+    "by": {
+      "zero": {
+        "n": 8,
+        "exact": 1,
+        "hits": 0,
+        "targets": 0,
+        "pred": 7,
+        "empty": 1,
+        "f1": 0.125,
+        "at_least_two_hits": 0
+      },
+      "one": {
+        "n": 8,
+        "exact": 7,
+        "hits": 8,
+        "targets": 8,
+        "pred": 9,
+        "empty": 0,
+        "f1": 0.9583,
+        "at_least_two_hits": 0
+      },
+      "multi": {
+        "n": 8,
+        "exact": 2,
+        "hits": 9,
+        "targets": 16,
+        "pred": 10,
+        "empty": 0,
+        "f1": 0.6667,
+        "at_least_two_hits": 2
+      }
+    },
+    "macro": 0.5833
+  },
+  "unified_text": {
+    "valid": 18,
+    "by": {
+      "zero": {
+        "n": 8,
+        "exact": 2,
+        "hits": 0,
+        "targets": 0,
+        "pred": 4,
+        "empty": 2,
+        "f1": 0.25,
+        "at_least_two_hits": 0
+      },
+      "one": {
+        "n": 8,
+        "exact": 5,
+        "hits": 6,
+        "targets": 8,
+        "pred": 7,
+        "empty": 0,
+        "f1": 0.7083,
+        "at_least_two_hits": 0
+      },
+      "multi": {
+        "n": 8,
+        "exact": 3,
+        "hits": 8,
+        "targets": 16,
+        "pred": 13,
+        "empty": 0,
+        "f1": 0.5417,
+        "at_least_two_hits": 3
+      }
+    },
+    "macro": 0.5
+  }
+}

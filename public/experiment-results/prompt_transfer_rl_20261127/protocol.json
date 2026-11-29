@@ -1,0 +1,22 @@
+{
+  "base": "TimeLens2-4B-SFT",
+  "seed": 1,
+  "steps": 16,
+  "batch": 3,
+  "group_size": 4,
+  "rank": 16,
+  "lr": 1e-05,
+  "sampling": "same video frames independent of target count; 64 frames, max 160^2 pixels per frame, categorical token sampling",
+  "train_sources": 48,
+  "train_by_gt": {
+    "zero": 16,
+    "one": 16,
+    "two": 8,
+    "three_plus": 8
+  },
+  "train_dev_video_overlap": 0,
+  "eval": "prior three prompts, same 24 developer questions / 8 videos, 0,1,2 only; raw responses scored by semantic spans and requested format separately",
+  "primary": "per-prompt mean across the three strata of query-level event F1@0.5, exact [] for 0; compare to the frozen SFT on the identical input",
+  "reward": "semantic parser shared across all arms; exact [] for empty; V3 over decoded intervals for positives; malformed outputs -1; different valid serializations equivalent",
+  "diagnostic": "single small pilot; 8 internal development videos can have SFT exposure"
+}

@@ -4,6 +4,15 @@
 
 归档包含历史报告、评分、预测、运行状态与训练指标。原始预测按运行打包，部分大文件使用 gzip。
 
+## 近期实验设置与结果
+
+- [ACL Round 1：逐框信用分配与漏标保护](acl_round1_20261127/README.md)
+- [ACL Round 2：奖励对照与人为漏标压力测试](acl_round2_20261128/README.md)
+- [Haiku 智能体的 OMTG-Bench 评测](haiku_omtg_20261126/README.md)
+- [提示词及输出格式迁移诊断](prompt_transfer_rl_20261127/README.md)
+
+## 历史归档
+
 | 运行 | 归档文件数 |
 |---|---:|
 | [outputs/autoresearch_omtg_001](outputs/autoresearch_omtg_001) | 13 |

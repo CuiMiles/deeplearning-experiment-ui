@@ -1,0 +1,161 @@
+{
+  "final_reports_ready": {
+    "acl_round2_20261128": false,
+    "acl_round2_controls_20261128": false
+  },
+  "runs": {
+    "soccer_gmr": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg",
+        "holdout_multi",
+        "charades",
+        "activitynet"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "span_25": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "span_protect_25": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "span_30": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "span_protect_30": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [
+        "internal_dev",
+        "dev24"
+      ],
+      "evaluation_complete": false
+    },
+    "span_50": {
+      "training_complete": false,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "span_protect_50": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [
+        "internal_dev",
+        "dev24"
+      ],
+      "evaluation_complete": false
+    },
+    "omtg_temporal": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg",
+        "holdout_multi",
+        "charades",
+        "activitynet"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "scalar_discount": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg",
+        "holdout_multi",
+        "charades",
+        "activitynet"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    },
+    "scalar_discount_30": {
+      "training_complete": true,
+      "expected_suites": [
+        "internal_dev",
+        "dev24",
+        "omtg"
+      ],
+      "verified_suites": [],
+      "evaluation_complete": false
+    }
+  },
+  "scores": {
+    "soccer_gmr": {},
+    "span_25": {},
+    "span_protect_25": {},
+    "span_30": {},
+    "span_protect_30": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 70.42,
+        "EtF1": 59.67,
+        "later_hit_pct": 67.6
+      },
+      "dev24": {
+        "n": 48,
+        "tF1@0.5": 69.86,
+        "EtF1": 22.57,
+        "later_hit_pct": 46.88
+      }
+    },
+    "span_50": {},
+    "span_protect_50": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 69.25,
+        "EtF1": 54.71,
+        "later_hit_pct": 63.37
+      },
+      "dev24": {
+        "n": 48,
+        "tF1@0.5": 68.12,
+        "EtF1": 19.79,
+        "later_hit_pct": 42.71
+      }
+    },
+    "omtg_temporal": {},
+    "scalar_discount": {},
+    "scalar_discount_30": {}
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "created_unix": 1795790100.1035433,
+  "elapsed_s": 6.8,
+  "train_total": 800,
+  "train_distinct_videos": 659,
+  "train_by_pool": {
+    "verified_contrastive": 142,
+    "train949_multi": 98,
+    "omtg56k": 240,
+    "train949_single": 170,
+    "verified_empty": 150
+  },
+  "train_span_hist": {
+    "0": 150,
+    "1": 200,
+    "2": 98,
+    "3": 207,
+    "4": 85,
+    "5": 34,
+    "6": 13,
+    "7": 7,
+    "8": 6
+  },
+  "train_with_verified_distractors": 142,
+  "dev_total": 72,
+  "dev_distinct_videos": 80,
+  "dev_by_bucket": {
+    "dev_empty": 24,
+    "dev_contrastive": 24,
+    "dev_omtg56k_multi": 24
+  },
+  "overlaps": {
+    "train_vs_public_and_sealed_eval": 0,
+    "dev_vs_public_and_sealed_eval": 0,
+    "train_vs_internal_dev": 0
+  },
+  "sha256": {
+    "train_800": "825dae2be52927b9bca5ea1434a3831391900461b4b6ef5381198f024acd6f20",
+    "internal_dev_72": "ef9eeade06f052e61447f60b3ded5acb2a580f5490aca291c87ae7e27843c266"
+  }
+}
