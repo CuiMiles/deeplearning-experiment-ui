@@ -15,8 +15,8 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_50` | 完成 | 0/3 | 待完成 |
 | `span_protect_50` | 完成 | 3/3 | 完成 |
 | `omtg_temporal` | 完成 | 2/6 | 待完成 |
-| `scalar_discount` | 完成 | 2/6 | 待完成 |
-| `scalar_discount_30` | 完成 | 2/3 | 待完成 |
+| `scalar_discount` | 完成 | 3/6 | 待完成 |
+| `scalar_discount_30` | 完成 | 3/3 | 完成 |
 
 ## 已完成评测集的分数
 
@@ -48,8 +48,10 @@ B2 和整句折扣的最终配对统计：待生成。
 | `omtg_temporal` | dev24 | 48 | 70.00 | 28.24 | 56.25 |
 | `scalar_discount` | internal_dev | 72 | 68.23 | 57.87 | 63.44 |
 | `scalar_discount` | dev24 | 48 | 67.71 | 18.40 | 44.79 |
+| `scalar_discount` | omtg | 320 | 57.91 | 25.75 | 56.21 |
 | `scalar_discount_30` | internal_dev | 72 | 67.16 | 53.36 | 61.01 |
 | `scalar_discount_30` | dev24 | 48 | 68.12 | 20.14 | 44.79 |
+| `scalar_discount_30` | omtg | 320 | 57.25 | 24.08 | 53.76 |
 
 ## 附件
 
