@@ -18,7 +18,8 @@
         "internal_dev",
         "dev24",
         "omtg",
-        "holdout_multi"
+        "holdout_multi",
+        "charades"
       ],
       "evaluation_complete": false
     },
@@ -171,6 +172,12 @@
         "tF1@0.5": 72.62,
         "EtF1": 46.86,
         "later_hit_pct": 66.54
+      },
+      "charades": {
+        "n": 500,
+        "tF1@0.5": 63.13,
+        "EtF1": 58.8,
+        "later_hit_pct": null
       }
     },
     "span_25": {
