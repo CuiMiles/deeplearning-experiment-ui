@@ -114,7 +114,9 @@
         "charades",
         "activitynet"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     },
     "scalar_discount_30": {
@@ -124,7 +126,9 @@
         "dev24",
         "omtg"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     }
   },
@@ -201,7 +205,21 @@
       }
     },
     "omtg_temporal": {},
-    "scalar_discount": {},
-    "scalar_discount_30": {}
+    "scalar_discount": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 68.23,
+        "EtF1": 57.87,
+        "later_hit_pct": 63.44
+      }
+    },
+    "scalar_discount_30": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 67.16,
+        "EtF1": 53.36,
+        "later_hit_pct": 61.01
+      }
+    }
   }
 }
