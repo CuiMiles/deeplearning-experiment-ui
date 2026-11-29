@@ -141,9 +141,10 @@
         "dev24",
         "omtg",
         "holdout_multi",
-        "charades"
+        "charades",
+        "activitynet"
       ],
-      "evaluation_complete": false
+      "evaluation_complete": true
     },
     "scalar_discount_30": {
       "training_complete": true,
@@ -374,6 +375,12 @@
         "n": 500,
         "tF1@0.5": 63.0,
         "EtF1": 58.73,
+        "later_hit_pct": null
+      },
+      "activitynet": {
+        "n": 500,
+        "tF1@0.5": 64.31,
+        "EtF1": 57.8,
         "later_hit_pct": null
       }
     },
