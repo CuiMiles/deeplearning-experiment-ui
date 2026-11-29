@@ -2,7 +2,7 @@
 
 [实验设置](README.md) · [机器可读汇总](summary.json)
 
-主实验最终统计：待生成。
+主实验最终统计：已生成。
 B2 和整句折扣的最终配对统计：待生成。
 
 | 对照组 | 100 步训练 | 已核对完整评测集 | 整组评测 |
@@ -12,7 +12,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_protect_25` | 完成 | 3/3 | 完成 |
 | `span_30` | 完成 | 3/3 | 完成 |
 | `span_protect_30` | 完成 | 3/3 | 完成 |
-| `span_50` | 完成 | 2/3 | 待完成 |
+| `span_50` | 完成 | 3/3 | 完成 |
 | `span_protect_50` | 完成 | 3/3 | 完成 |
 | `omtg_temporal` | 完成 | 5/6 | 待完成 |
 | `scalar_discount` | 完成 | 6/6 | 完成 |
@@ -46,6 +46,7 @@ B2 和整句折扣的最终配对统计：待生成。
 | `span_protect_30` | omtg | 320 | 57.19 | 25.04 | 53.75 |
 | `span_50` | internal_dev | 72 | 67.94 | 51.31 | 59.90 |
 | `span_50` | dev24 | 48 | 65.90 | 19.10 | 41.67 |
+| `span_50` | omtg | 320 | 56.68 | 24.69 | 51.72 |
 | `span_protect_50` | internal_dev | 72 | 69.25 | 54.71 | 63.37 |
 | `span_protect_50` | dev24 | 48 | 68.12 | 19.79 | 42.71 |
 | `span_protect_50` | omtg | 320 | 57.47 | 25.41 | 53.42 |
@@ -67,3 +68,8 @@ B2 和整句折扣的最终配对统计：待生成。
 ## 附件
 
 - [B2 边界用例与整句奖励一致性核验](reward_preflight.json)
+- [OMTG 删标曲线及区间](omtg_curve.csv)
+- [删标效应的配对分析](paired_effects.csv)
+- [B1 奖励移植对照](b1_comparison.csv)
+- [误报、误拒答与单段评测](guardrails.csv)
+- [训练采样中隐藏末段的命中统计](hidden_training_events.csv)

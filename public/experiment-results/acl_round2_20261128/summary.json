@@ -1,6 +1,6 @@
 {
   "final_reports_ready": {
-    "acl_round2_20261128": false,
+    "acl_round2_20261128": true,
     "acl_round2_controls_20261128": false
   },
   "runs": {
@@ -89,9 +89,10 @@
       ],
       "verified_suites": [
         "internal_dev",
-        "dev24"
+        "dev24",
+        "omtg"
       ],
-      "evaluation_complete": false
+      "evaluation_complete": true
     },
     "span_protect_50": {
       "training_complete": true,
@@ -292,6 +293,12 @@
         "tF1@0.5": 65.9,
         "EtF1": 19.1,
         "later_hit_pct": 41.67
+      },
+      "omtg": {
+        "n": 320,
+        "tF1@0.5": 56.68,
+        "EtF1": 24.69,
+        "later_hit_pct": 51.72
       }
     },
     "span_protect_50": {
