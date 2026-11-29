@@ -86,7 +86,9 @@
         "dev24",
         "omtg"
       ],
-      "verified_suites": [],
+      "verified_suites": [
+        "internal_dev"
+      ],
       "evaluation_complete": false
     },
     "span_protect_50": {
@@ -264,7 +266,14 @@
         "later_hit_pct": 53.75
       }
     },
-    "span_50": {},
+    "span_50": {
+      "internal_dev": {
+        "n": 72,
+        "tF1@0.5": 67.94,
+        "EtF1": 51.31,
+        "later_hit_pct": 59.9
+      }
+    },
     "span_protect_50": {
       "internal_dev": {
         "n": 72,
